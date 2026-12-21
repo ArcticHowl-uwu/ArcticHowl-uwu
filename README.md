@@ -1,35 +1,80 @@
-# 𝔄𝔯𝔠𝔱𝔦𝔠ℌ𝔬𝔴𝔩𝔘𝔴𝔘
-**Developer & Analyst | Game Dev Enthusiast | Tech Explorer**
+<h1 align="center">Hi! I'm 𝕬𝖗𝖈𝖙𝖎𝖈𝕳𝖔𝖜𝖑𝖀𝖜𝖀</h1>
 
 ---
 
-My process is a continuous loop of exploration: from game design and software architecture to data analysis. 
-I build tools to solve complex problems and create immersive experiences.
-
-I view technology and logic as methods to help others navigate and interact with information from the real (and virtual) world.
-
----
-
-### More about me
-
-**I'm currently working on** → Expanding my game development skills & financial tools.
-
-**I'm currently studying** → Advanced Algorithms and Game Engines.
-
-**Fun Fact** → I enjoy deconstructing logic, whether it's in a game mechanic or a data set.
+<p align="center">
+  <!-- Line 1: Neon Pink -->
+  <a href="https://git.io/typing-svg">
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&duration=3000&pause=1000&color=FF2A85&center=true&vCenter=true&width=600&lines=FULL-STACK+DEVELOPER;DISCORD+BOT+CREATOR;MINECRAFT+MODDER" alt="Typing SVG Pink" />
+  </a>
+  <br />
+  <!-- Line 2: Cold Sapphire -->
+  <a href="https://git.io/typing-svg">
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=20&duration=3000&pause=1000&color=2E86FF&center=true&vCenter=true&width=600&lines=INDIE+GAME+DEV+(UNITY+%26+BLENDER);CONTENT+CREATOR+%40FURRYRESPAWN" alt="Typing SVG Sapphire" />
+  </a>
+</p>
 
 ---
 
+<p align="left">
+  <a href="https://git.io/typing-svg">
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&duration=2000&pause=1000&color=FF2A85&center=false&vCenter=true&width=320&lines=ABOUT+ME" alt="ABOUT ME" />
+  </a>
+</p>
 
-### Tech stack
+Full-stack developer by day; builder of bots, mods, and 3D worlds the rest of the time. I like tearing apart complex logic and turning it into clean tools or fun games.
 
-![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54)
-![JavaScript](https://img.shields.io/badge/javascript-%23323330.svg?style=for-the-badge&logo=javascript&logoColor=%23F7DF1E)
-![C#](https://img.shields.io/badge/c%23-%23239120.svg?style=for-the-badge&logo=c-sharp&logoColor=white)
-![Unity](https://img.shields.io/badge/unity-%23000000.svg?style=for-the-badge&logo=unity&logoColor=white)
-![MySQL](https://img.shields.io/badge/mysql-%2300f.svg?style=for-the-badge&logo=mysql&logoColor=white)
-![Git](https://img.shields.io/badge/git-%23F05032.svg?style=for-the-badge&logo=git&logoColor=white)
-![Visual Studio Code](https://img.shields.io/badge/Visual%20Studio%20Code-0078d7.svg?style=for-the-badge&logo=visual-studio-code&logoColor=white)
-![Linux](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black)
+* **Stack:** Python, TypeScript, and Java.
+* **Automation:** Custom **Discord bots** and backend utilities.
+* **Modding:** **Minecraft mods** and technical system design.
+* **Game Dev:** Building **Gelatininia** with **Unity** and **Blender**.
+* **Content:** Hispanic gaming videos on YouTube (**[FurryRespawn](https://www.youtube.com/@FurryRespawn)**).
 
+---
 
+<p align="left">
+  <a href="https://git.io/typing-svg">
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&duration=2000&pause=1000&color=FF2A85&center=false&vCenter=true&width=320&lines=TECH+%26+TOOLS" alt="TECH & TOOLS" />
+  </a>
+</p>
+
+`Python` · `TypeScript` · `Java` · `Unity` · `Blender` · `Discord` · `Git` · `Docker`
+
+---
+
+<p align="left">
+  <a href="https://git.io/typing-svg">
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&duration=2000&pause=1000&color=FF2A85&center=false&vCenter=true&width=320&lines=DISCORD+PRESENCE" alt="DISCORD PRESENCE" />
+  </a>
+</p>
+
+<a href="https://discord.com/users/1367555975233667112">
+  <img src="https://lanyard.cnrad.dev/api/1367555975233667112?theme=dark&borderRadius=10px" alt="Discord Presence" />
+</a>
+
+---
+
+<p align="left">
+  <a href="https://git.io/typing-svg">
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&duration=2000&pause=1000&color=FF2A85&center=false&vCenter=true&width=320&lines=LINKS" alt="LINKS" />
+  </a>
+</p>
+
+<p align="left">
+  <a href="https://discord.com/users/1367555975233667112">
+    <img src="https://img.shields.io/badge/DISCORD-0F52BA?style=for-the-badge" alt="DISCORD" />
+  </a>
+  <a href="https://www.youtube.com/@FurryRespawn">
+    <img src="https://img.shields.io/badge/YOUTUBE-FF2A85?style=for-the-badge" alt="YOUTUBE" />
+  </a>
+</p>
+
+---
+
+<p align="left">
+  <a href="https://git.io/typing-svg">
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&duration=2000&pause=1000&color=FF2A85&center=false&vCenter=true&width=320&lines=PROFILE+VIEWS" alt="PROFILE VIEWS" />
+  </a>
+</p>
+
+![Profile Views](https://komarev.com/ghpvc/?username=ArcticHowl-uwu&color=FF2A85&style=flat-square&label=PROFILE+VIEWS)
