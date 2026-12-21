@@ -32,13 +32,20 @@ Full-stack developer by day; builder of bots, mods, and 3D worlds the rest of th
 
 ---
 
-<p align="left">
-  <a href="https://git.io/typing-svg">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&duration=2000&pause=1000&color=FF2A85&center=false&vCenter=true&width=320&lines=TECH+%26+TOOLS" alt="TECH & TOOLS" />
-  </a>
-</p>
+<a href="https://git.io/typing-svg">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&height=30&duration=2000&pause=1000&color=FF2A85&center=false&vCenter=true&width=320&lines=TECH+%26+TOOLS" alt="TECH & TOOLS" />
+</a>
 
-`Python` · `TypeScript` · `Java` · `Unity` · `Blender` · `Discord` · `Git` · `Docker`
+<p align="left">
+  <img src="https://img.shields.io/badge/PYTHON-0F52BA?style=for-the-badge" alt="PYTHON" />
+  <img src="https://img.shields.io/badge/TYPESCRIPT-FF2A85?style=for-the-badge" alt="TYPESCRIPT" />
+  <img src="https://img.shields.io/badge/JAVA-0F52BA?style=for-the-badge" alt="JAVA" />
+  <img src="https://img.shields.io/badge/UNITY-FF2A85?style=for-the-badge" alt="UNITY" />
+  <img src="https://img.shields.io/badge/BLENDER-0F52BA?style=for-the-badge" alt="BLENDER" />
+  <img src="https://img.shields.io/badge/DISCORD-FF2A85?style=for-the-badge" alt="DISCORD" />
+  <img src="https://img.shields.io/badge/GIT-0F52BA?style=for-the-badge" alt="GIT" />
+  <img src="https://img.shields.io/badge/DOCKER-FF2A85?style=for-the-badge" alt="DOCKER" />
+</p>
 
 ---
 
